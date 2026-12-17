@@ -130,6 +130,6 @@ jobs:
 
       - name: SonarCloud Scan
         if: needs.changes.outputs.source == 'true' && github.actor != 'dependabot[bot]'
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
